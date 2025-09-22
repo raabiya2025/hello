@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Colored Text and Button</title>
+  <style>
+    /* Change the color of the heading and paragraph */
+    h1 {
+      color: darkblue;
+    }
+    p {
+      color: darkgreen;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello, this is simple colored text!</h1>
+  <p>This paragraph is green.</p>
+
+  <!-- Button to change background color -->
+  <button onclick="changeBackground()">Change Background Color</button>
+
+  <script>
+    function changeBackground() {
+      // Change the background color to lightyellow
+      document.body.style.backgroundColor = 'lightyellow';
+    }
+  </script>
+</body>
+</html>
